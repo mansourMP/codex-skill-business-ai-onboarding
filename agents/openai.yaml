@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business AI Onboarding"
+  short_description: "Onboard non-technical teams to Codex safely"
+  default_prompt: "Use $business-ai-onboarding to plan and operationalize a safe rollout for a non-technical business team."
